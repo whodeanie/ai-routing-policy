@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-routing-policy"
+version = "0.1.0"
+description = "Policy-driven model routing by risk, latency, capability, and budget."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Kerry Dean Jr." }]
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
